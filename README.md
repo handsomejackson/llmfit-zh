@@ -209,7 +209,7 @@ tar -xzf "$ASSET"
 
 ## 10. 免费版与完整版
 
-免费版仓库：https://github.com/handsomejackson/llmfit-zh
+免费版仓库：https://github.com/handsomejackson/llmfit-zh（commit 7dc0861 / 7dc0861ad21a3f3a1510db398ea0783b4550aac2）
 
 完整版（本文 + PDF + 日志）发在知识星球「开源抢先站」。星球原文与 PDF 主题链接：【待发布】。
 
